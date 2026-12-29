@@ -6,7 +6,7 @@ Web Fishing Arcade Platform presents product screens, client configuration examp
 
 ## Product Screenshots
 
-The screenshots below are stored in [`docs/screenshots/`](docs/screenshots/) and show the product interface materials available in this repository.
+
 
 ![Web fishing arcade project screen 01](docs/screenshots/11111.png)
 
