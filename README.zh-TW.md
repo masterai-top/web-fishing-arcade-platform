@@ -6,7 +6,6 @@ Web Fishing Arcade Platform 整理瀏覽器端捕鱼遊戲專案的產品介面�
 
 ## 產品截圖
 
-以下截圖取自 [`docs/screenshots/`](docs/screenshots/)，用於呈現捕鱼遊戲介面與產品樣貌。
 
 ![Web 捕鱼專案介面截圖 01](docs/screenshots/11111.png)
 
