@@ -6,7 +6,7 @@ Web Fishing Arcade Platform 汇集浏览器端捕鱼游戏项目的产品界面�
 
 ## 产品截图
 
-以下截图来自 [`docs/screenshots/`](docs/screenshots/)，用于展示捕鱼游戏界面和项目产品形态。
+以下截图用于展示捕鱼游戏界面和项目产品形态。
 
 ![Web 捕鱼项目界面截图 01](docs/screenshots/11111.png)
 
